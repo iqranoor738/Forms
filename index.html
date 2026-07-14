@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Challenge</title>
+</head>
+<body>
+    <h1>User Registration Form.</h1>
+    <form>
+        <p>First name:
+         <br>   <input type="text" name="First name" size="15"
+           maxlength="30"/>
+        </p>
+        <p>Last Name
+          <br>  <input type="text" name="Last name" size="15" maxlength="30"/>
+        </p>
+        <p>password:
+        <br> <input type="password" name="password" size="15" maxlength="30"/>
+        </p>
+        <p>Bio:
+        <br> <textarea id="bio" name="bio" rows="4" cols="50"></textarea> <br>                    
+        </p>
+        <p>Gender:
+            <fieldset>
+         <br> <input type="radio"  id="male"  name="gender" value="male">
+          <label for="male">Male</label><br>
+
+           <br> <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label><br>
+
+           <br> <input type="radio" id="other" name="gender " value="other">
+          <label for="other">other</label> <br>
+        </fieldset>
+        </p>
+        <p>Interests:
+            <fieldset>
+            <br> <input type="checkbox" id="Music" name="Interests" value="Music">
+            <label for="Music">Music</label><br>
+
+             <br> <input type="checkbox"  id="Sports"  name="Interests"  value="Sports">
+            <label for="Sports">Sports</label><br>
+            
+             <br> <input type="checkbox" id="Reading" name="Interests" value="Reading">
+            <label for="Reading">Reading</label><br>
+        </fieldset> 
+        </p>
+         <label for="Country">Country</label>
+         <select id="Country" name="Country">
+            <option value="United States">United States</option>
+            <option value="Canada">Canada</option>
+            <option value="Australia">Australia</option>
+            <option value="others">others</option>        
+        </select> 
+        <br>
+        <p>
+        <label for="fav Color">Preferred Colours</label>
+         <br> <input type="color" id="fav Color" name="fav Color" list="Preferred Color">  
+        <datalist id="Preferred Colors:">
+        </datalist>
+        </p>
+        <p>Profile Picture:
+            <br> <input type="file" id="Profile Picture" name="Profile Picture" img="choose file">
+        </p>
+        <p>
+            <form>
+          <label for="Birthdate">Birthdate:</label>
+           <br> <input type="date" type="text" id="Birthdate" name="Birthdate" value="mm/dd/yyy">
+            </form> 
+        </p>
+        <p>
+            <form>
+                <label for="Email">Email:</label>
+           <br> <input type="email" name="Email " id="Email"/>
+          </form>
+        </p>
+        <p>
+            <form>
+                <label for="url">Website:</label>
+                 <br> <input type="url" name="url" id="url"/>
+            </form>
+        </p>
+        <p>
+            <form>
+                <label for="search" >Search:</label>
+                 <br> <input type="search" id="Search" name="iqra">
+            </form>
+        </p>
+            <p>
+                <form>
+                     <br> <input type="submit" value="submit">
+                </form>
+            </p>       
+    </form>
+</body>
+</html>
